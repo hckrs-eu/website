@@ -1,9 +1,16 @@
+<?php
+require_once $_SERVER['DOCUMENT_ROOT'] . '/_.php';
+
+function _owa() {
+    if (OWA_ENABLED) {
+?>
+
 <!-- Start Open Web Analytics Tracker -->
 <script type="text/javascript">
 //<![CDATA[
 var owa_baseUrl = 'https://owa.rce.sk/';
 var owa_cmds = owa_cmds || [];
-owa_cmds.push(['setSiteId', '1e0ac4e36d3cad81d833dbe515b1cd99']);
+owa_cmds.push(['setSiteId', '<?= OWA_SITE_ID ?>']);
 owa_cmds.push(['trackPageView']);
 owa_cmds.push(['trackClicks']);
 
@@ -16,3 +23,8 @@ owa_cmds.push(['trackClicks']);
 //]]>
 </script>
 <!-- End Open Web Analytics Code -->
+
+<?php
+    }
+}
+?>
