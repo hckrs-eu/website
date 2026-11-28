@@ -1,8 +1,8 @@
 <?php
 require_once $_SERVER['DOCUMENT_ROOT'] . '/_.php';
 
-$ari_shown = defined(ARI_PARAM) && ARI_PARAM && isset($_GET[ARI_PARAM]);
-$noi_shown = defined(NOI_PARAM) && NOI_PARAM && isset($_GET[NOI_PARAM]);
+$ari_shown = defined('ARI_PARAM') && ARI_PARAM && isset($_GET[ARI_PARAM]);
+$noi_shown = defined('NOI_PARAM') && NOI_PARAM && isset($_GET[NOI_PARAM]);
 
 $since = new DateTime("2026-10-23");
 $now = new DateTime("now");
@@ -39,7 +39,7 @@ if ($diff->d > 0) {
 
 <h3>ari</h3>
 <p <?php if ($ari_shown) { ?>
-  id="<?=ARI_PARAM?>" data-<?=$ari_param?>="<?=htmlspecialchars(ARI_CIPHERTEXT?:'',ENT_QUOTES,'UTF-8')?>"
+  id="<?=ARI_PARAM?>" data-<?=ARI_PARAM?>="<?=htmlspecialchars(ARI_CIPHERTEXT?:'',ENT_QUOTES,'UTF-8')?>"
 <?php } ?>>
   i'm a very smart and beautiful irish kitty girl. my primary ctf categories are forensics and misc.
   i also enjoy music, programming and photographing.
@@ -52,7 +52,7 @@ if ($diff->d > 0) {
 
 <h3>noi</h3>
 <p <?php if ($noi_shown) { ?>
-  id="<?=NOI_PARAM?>" data-<?=$noi_param?>="<?=htmlspecialchars(NOI_CIPHERTEXT?:'',ENT_QUOTES,'UTF-8')?>"
+  id="<?=NOI_PARAM?>" data-<?=NOI_PARAM?>="<?=htmlspecialchars(NOI_CIPHERTEXT?:'',ENT_QUOTES,'UTF-8')?>"
 <?php } ?>>
   a slovak larper protogen thing. linux sysadmin alongside being a student. regarding ctfs,
   my primary category is web. i enjoy setting up systems in a declarative manner (sometimes).
