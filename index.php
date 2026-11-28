@@ -60,7 +60,7 @@ if ($diff->d > 0) {
   but i also use python, js/ts, php (yes, i love php) and i want to learn rust or zig.
 </p>
 <div class="member-link">
-  <a href="/noi">here you can learn about me more:
+  <a href="noi">here you can learn about me more:
     <img src="/assets/img/buttons/noi.png"/>
   </a>
 </div>
