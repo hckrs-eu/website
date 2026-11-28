@@ -10,5 +10,6 @@ d('ARI_PARAM', '');
 d('NOI_CIPHERTEXT', '');
 d('ARI_PARAM', '');
 
-d('OWA_ENABLED', false);
-d('OWA_SITE_ID', '');
+d('POSTHOG_ENABLED', false);
+d('POSTHOG_URL', '');
+d('POSTHOG_SITE_ID', '');

@@ -3,7 +3,7 @@ require_once $_SERVER['DOCUMENT_ROOT'] . '/_.php';
 function _footer() {
 ?>
     </div>
-    <?php _owa(); ?>
+    <?php _posthog(); ?>
   </body>
 </html>
 <?php } ?>
